@@ -1,0 +1,38 @@
+[
+  {
+    "name": "click",
+    "version": "8.5.1",
+    "published": "2026-11-06T17:36:59",
+    "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+    "wheel": "click-8.5.1-py3-none-any.whl",
+    "source": "https://pypi.org/project/click/8.5.1/",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "scenedetect",
+    "version": "0.7.4",
+    "published": "2026-12-05T19:50:24",
+    "sha256": "c3e8dc4ec2d5e85f3431469cc3a2f389ae24f098c19bd3e345336a8c1b56f6ad",
+    "wheel": "scenedetect-0.7.4-py3-none-any.whl",
+    "source": "https://pypi.org/project/scenedetect/0.7.4/",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "pysubs2",
+    "version": "1.9.1",
+    "published": "2026-10-30T00:24:16",
+    "sha256": "4210ebedc54e8272e741fc5888a1721f74056bbd91b7aac7cc90b6559cd055b4",
+    "wheel": "pysubs2-1.9.1-py3-none-any.whl",
+    "source": "https://pypi.org/project/pysubs2/1.9.1/",
+    "license": "MIT"
+  },
+  {
+    "name": "librosa",
+    "version": "1.1.0",
+    "published": "2026-12-14T15:24:32",
+    "sha256": "b2be5ae78e6e869a38992314d63afc6355d0500dc371d4f90e0e91518fe5f3d8",
+    "wheel": "librosa-1.1.0-py3-none-any.whl",
+    "source": "https://pypi.org/project/librosa/1.1.0/",
+    "license": "ISC"
+  }
+]

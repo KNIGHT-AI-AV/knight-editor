@@ -1,0 +1,4 @@
+id,path,role,title
+A,original.mp4,camera,Action
+B,alternate.mp4,camera,Reaction
+C,,missing,Expected third angle

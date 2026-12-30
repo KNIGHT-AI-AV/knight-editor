@@ -1,0 +1,152 @@
+[
+  {
+    "listed": "heygen-com/hyperframes",
+    "repository": "heygen-com/hyperframes",
+    "commit": "5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec",
+    "date": "2026-12-30T12:17:10Z",
+    "license": "Apache-2.0",
+    "role": "Seam and animation timing",
+    "inspect": [
+      ".agents/skills/motion-doctrine/references/seam-gate.md",
+      "packages/cli/src/measure/sync.ts"
+    ],
+    "url": "https://github.com/heygen-com/hyperframes/tree/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec",
+    "cached": 9984,
+    "tree_entries": 12335
+  },
+  {
+    "listed": "OpenMontageInc/OpenMontage",
+    "repository": "OpenMontageInc/OpenMontage",
+    "commit": "cdf36a075870201b164c1d865c00dbf7243c9ac0",
+    "date": "2026-12-24T09:43:11-08:00",
+    "license": "AGPL-3.0",
+    "role": "Source coverage and pacing",
+    "inspect": [
+      "lib/source_media_review.py",
+      "lib/verify_scene_pacing.py"
+    ],
+    "url": "https://github.com/OpenMontageInc/OpenMontage/tree/cdf36a075870201b164c1d865c00dbf7243c9ac0",
+    "cached": 2035,
+    "tree_entries": 2314
+  },
+  {
+    "listed": "browser-use/video-use",
+    "repository": "browser-use/video-use",
+    "commit": "43cfc566833548093455c9d4a46bd69913b7e552",
+    "date": "2026-10-08T15:16:59-07:00",
+    "license": "MIT",
+    "role": "Transcript selects and rendering",
+    "inspect": [
+      "helpers/pack_transcripts.py",
+      "helpers/render.py"
+    ],
+    "url": "https://github.com/browser-use/video-use/tree/43cfc566833548093455c9d4a46bd69913b7e552",
+    "cached": 32,
+    "tree_entries": 36
+  },
+  {
+    "listed": "lemomo-ai/lemo-opuscar",
+    "repository": "lemomo-ai/lemo-opuscar",
+    "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "date": "2026-11-26T20:48:04+11:00",
+    "license": "Mixed, see LICENSE and REUSE.toml",
+    "role": "Look exploration only",
+    "inspect": [
+      "LICENSE",
+      "REUSE.toml"
+    ],
+    "url": "https://github.com/lemomo-ai/lemo-opuscar/tree/439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "cached": 1819,
+    "tree_entries": 3950
+  },
+  {
+    "listed": "Vincentwei1021/video-shotcraft",
+    "repository": "Vincentwei1021/video-shotcraft",
+    "commit": "7c8f06b6720833a48809f2201d8085b78fa4a486",
+    "date": "2026-12-29T20:47:54+08:00",
+    "license": "Apache-2.0",
+    "role": "Rhythm and product coverage",
+    "inspect": [
+      "references/final-review.md",
+      "references/music-beat-sync.md"
+    ],
+    "url": "https://github.com/Vincentwei1021/video-shotcraft/tree/7c8f06b6720833a48809f2201d8085b78fa4a486",
+    "cached": 650,
+    "tree_entries": 1234
+  },
+  {
+    "listed": "lucent-spaces/brag",
+    "repository": "latent-spaces/brag",
+    "commit": "51a7c5adb8d8dbd766882b12aa35dd167dfa358f",
+    "date": "2026-12-21T22:55:37+02:00",
+    "license": "MIT",
+    "role": "Launch-film story",
+    "inspect": [
+      "skills/brag/references/step-2-plan.md",
+      "skills/brag/references/step-4-deliver.md"
+    ],
+    "url": "https://github.com/latent-spaces/brag/tree/51a7c5adb8d8dbd766882b12aa35dd167dfa358f",
+    "cached": 51,
+    "tree_entries": 367
+  },
+  {
+    "listed": "zhouxiaoka/autoclip",
+    "repository": "zhouxiaoka/autoclip",
+    "commit": "2bd6983d39dcf719c7b35d8a24bb836f427455e4",
+    "date": "2026-12-30T21:44:46+08:00",
+    "license": "MIT",
+    "role": "Subject protection and tracking",
+    "inspect": [
+      "backend/services/studio/framing_parts/shot_solver.py",
+      "backend/services/studio/framing_parts/speaker_tracking.py"
+    ],
+    "url": "https://github.com/zhouxiaoka/autoclip/tree/2bd6983d39dcf719c7b35d8a24bb836f427455e4",
+    "cached": 2448,
+    "tree_entries": 3806
+  },
+  {
+    "listed": "nexu-io/openmotion",
+    "repository": "nexu-io/openmotion",
+    "commit": "7390abc9237e80bf1846d5975f00a532c5c5466c",
+    "date": "2026-12-29T10:40:34+08:00",
+    "license": "Apache-2.0",
+    "role": "Revision state and graphics",
+    "inspect": [
+      "docs/product/edit-core.md",
+      "docs/product/preview-edit-reconciliation.md"
+    ],
+    "url": "https://github.com/nexu-io/openmotion/tree/7390abc9237e80bf1846d5975f00a532c5c5466c",
+    "cached": 9563,
+    "tree_entries": 15684
+  },
+  {
+    "listed": "JuneYaooo/rea-video",
+    "repository": "JuneYaooo/rea-video",
+    "commit": "fc2879f92e7392311aa312bbba2fe5c1a7c30362",
+    "date": "2026-12-28T09:20:07-08:00",
+    "license": "Apache-2.0",
+    "role": "Reference deconstruction",
+    "inspect": [
+      "rea_video/review.py",
+      "rea_video/aspects/editing.py"
+    ],
+    "url": "https://github.com/JuneYaooo/rea-video/tree/fc2879f92e7392311aa312bbba2fe5c1a7c30362",
+    "cached": 156,
+    "tree_entries": 960
+  },
+  {
+    "listed": "kajisho5/ffmpeg-skill",
+    "repository": "kajisho5/ffmpeg-skill",
+    "commit": "7e14f322ed0a9a42a2dbee53eb53cc3bd3cc025c",
+    "date": "2026-12-30T20:32:55+09:00",
+    "license": "MIT in root LICENSE",
+    "role": "Output verification",
+    "inspect": [
+      "src/tools/verify.rs",
+      "src/tools/check.rs"
+    ],
+    "url": "https://github.com/kajisho5/ffmpeg-skill/tree/7e14f322ed0a9a42a2dbee53eb53cc3bd3cc025c",
+    "cached": 344,
+    "tree_entries": 423
+  }
+]

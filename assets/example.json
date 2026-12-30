@@ -1,0 +1,50 @@
+{
+  "size": [
+    1280,
+    720
+  ],
+  "fps": "24",
+  "sound": "music-only",
+  "mix": "mix.wav",
+  "expected_frames": 96,
+  "sources": {
+    "A": {
+      "path": "original.mp4",
+      "role": "camera",
+      "reviewed": true,
+      "display_sdr": true
+    },
+    "B": {
+      "path": "alternate.mp4",
+      "role": "camera",
+      "reviewed": true,
+      "display_sdr": true
+    }
+  },
+  "shots": [
+    {
+      "source": "A",
+      "in": 5,
+      "frames": 36,
+      "subject": "Action",
+      "chapter": "Open",
+      "reason": "Establish the full movement"
+    },
+    {
+      "source": "B",
+      "in": 12,
+      "frames": 29,
+      "subject": "Reaction",
+      "chapter": "Response",
+      "reason": "Reverse direction on action"
+    },
+    {
+      "source": "A",
+      "in": 44,
+      "frames": 31,
+      "subject": "Action",
+      "chapter": "Response",
+      "reason": "Return for the close"
+    }
+  ]
+}

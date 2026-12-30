@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knight Editor"
+  short_description: "Edit in Resolve and check picture, sound and delivery"
+  default_prompt: "Use $knight-editor to survey the source footage, plan an editable timeline and verify the actual exports."
